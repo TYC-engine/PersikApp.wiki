@@ -1,0 +1,1 @@
+Hi this app name of "PersikApp" Why is that? Because I decided to name the app after my cat. Also, inside this app there is IDE Although this application is needed to install my Programming Language, there will be an IDE there and the programming language is called "Monolith"
